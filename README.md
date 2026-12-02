@@ -4,7 +4,7 @@
 
 CareCompass helps case managers see which clients may need a check in, what's driving that risk, and which compliance deadlines are slipping, while keeping client data locked down to the people who are allowed to see it.
 
-> 🔒 **All data in this project is synthetic.** Every client, name and record is randomly generated. No real protected health information (PHI) is used.
+>  **All data in this project is synthetic.** Every client, name and record is randomly generated. No real protected health information (PHI) is used.
 
 ![CareCompass client profile](screenshot.png)
 
